@@ -1,6 +1,6 @@
 {
 	"texture_data": {
-		"fc_crafting_bench_t1": {
+		"facility_crafting_bench_t1": {
 			"textures": "textures/blocks/benches/crafting/t1"
 		}
 	}
