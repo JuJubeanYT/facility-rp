@@ -1,0 +1,42 @@
+{
+	"format_version": 2,
+	"metadata": {
+		"authors": [
+			"JuJu"
+		],
+		"generated_with": {
+			"bridge": [
+				"2.7.54"
+			],
+			"dash": [
+				"0.11.7"
+			]
+		}
+	},
+	"header": {
+		"name": "Facility",
+		"description": "Official addon for cool and funny server ig idk",
+		"min_engine_version": [
+			1,
+			26,
+			0
+		],
+		"uuid": "193200c1-2933-4c9a-b62c-b6ca3618d724",
+		"version": [
+			1,
+			0,
+			0
+		]
+	},
+	"modules": [
+		{
+			"type": "resources",
+			"uuid": "724d3508-e1a9-40d0-af70-2b070e294ec4",
+			"version": [
+				1,
+				0,
+				0
+			]
+		}
+	]
+}
