@@ -1,7 +1,7 @@
 {
 	"texture_data": {
-		"fc_larping_table": {
-			"textures": "textures/blocks/larping_table"
+		"fc_crafting_bench_t1": {
+			"textures": "textures/blocks/benches/crafting/t1"
 		}
 	}
 }

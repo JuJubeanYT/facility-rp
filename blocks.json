@@ -1,6 +1,13 @@
 {
-	"fc:larping_table": {
-		"sound": "stone",
-		"textures": "fc_larping_table"
+	"fc:crafting_bench_t1": {
+		"sound": "wood",
+		"textures": {
+			"north": "crafting_table_front",
+			"south": "crafting_table_front",
+			"east": "crafting_table_side",
+			"west": "crafting_table_side",
+			"down": "crafting_table_bottom",
+			"up": "fc_crafting_bench_t1"
+		}
 	}
 }
