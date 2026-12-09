@@ -1,4 +1,6 @@
 {
+	"resource_pack_name": "Facility",
+	"texture_name": "atlas.terrain",
 	"texture_data": {
 		"facility_crafting_bench_t1": {
 			"textures": "textures/blocks/benches/crafting/t1"
