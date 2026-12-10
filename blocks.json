@@ -9,5 +9,16 @@
 			"down": "crafting_table_bottom",
 			"up": "facility_crafting_bench_t1"
 		}
+	},
+	"facility:forge_t1": {
+		"sound": "stone",
+		"textures": {
+			"north": "facility_foundry_t1_side1",
+			"south": "facility_foundry_t1_side1",
+			"east": "facility_foundry_t1_side2",
+			"west": "facility_foundry_t1_side2",
+			"down": "smithing_table_top",
+			"up": "smithing_table_bottom"
+		}
 	}
 }
