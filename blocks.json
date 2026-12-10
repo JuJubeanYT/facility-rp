@@ -17,8 +17,8 @@
 			"south": "facility_foundry_t1_side1",
 			"east": "facility_foundry_t1_side2",
 			"west": "facility_foundry_t1_side2",
-			"down": "smithing_table_top",
-			"up": "smithing_table_bottom"
+			"down": "smithing_table_bottom",
+			"up": "smithing_table_top"
 		}
 	}
 }
