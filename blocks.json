@@ -1,5 +1,5 @@
 {
-	"facility:crafting_bench_t2": {
+	"facility:crafting_bench_t1": {
 		"sound": "wood",
 		"textures": {
 			"north": "crafting_table_front",
@@ -10,7 +10,7 @@
 			"up": "facility_crafting_bench_t1"
 		}
 	},
-	"facility:crafting_bench_t3": {
+	"facility:crafting_bench_t2": {
 		"sound": "wood",
 		"textures": {
 			"north": "crafting_table_front",
@@ -21,7 +21,7 @@
 			"up": "facility_crafting_bench_t2"
 		}
 	},
-	"facility:crafting_bench_t1": {
+	"facility:crafting_bench_t3": {
 		"sound": "wood",
 		"textures": {
 			"north": "crafting_table_front",
