@@ -5,11 +5,29 @@
 		"facility_crafting_bench_t1": {
 			"textures": "textures/blocks/benches/crafting/t1"
 		},
+		"facility_crafting_bench_t2": {
+			"textures": "textures/blocks/benches/crafting/t2"
+		},
+		"facility_crafting_bench_t3": {
+			"textures": "textures/blocks/benches/crafting/t3"
+		},
 		"facility_foundry_t1_side1": {
 			"textures": "textures/blocks/benches/forge/t1_side1"
 		},
 		"facility_foundry_t1_side2": {
 			"textures": "textures/blocks/benches/forge/t1_side2"
+		},
+		"facility_foundry_t2_side2": {
+			"textures": "textures/blocks/benches/forge/t2_side1"
+		},
+		"facility_foundry_t2_side1": {
+			"textures": "textures/blocks/benches/forge/t2_side2"
+		},
+		"facility_foundry_t3_side1": {
+			"textures": "textures/blocks/benches/forge/t3_side1"
+		},
+		"facility_foundry_t3_side2": {
+			"textures": "textures/blocks/benches/forge/t3_side2"
 		}
 	}
 }

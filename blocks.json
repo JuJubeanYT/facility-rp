@@ -1,5 +1,5 @@
 {
-	"facility:crafting_bench_t1": {
+	"facility:crafting_bench_t2": {
 		"sound": "wood",
 		"textures": {
 			"north": "crafting_table_front",
@@ -10,6 +10,28 @@
 			"up": "facility_crafting_bench_t1"
 		}
 	},
+	"facility:crafting_bench_t3": {
+		"sound": "wood",
+		"textures": {
+			"north": "crafting_table_front",
+			"south": "crafting_table_front",
+			"east": "crafting_table_side",
+			"west": "crafting_table_side",
+			"down": "crafting_table_bottom",
+			"up": "facility_crafting_bench_t2"
+		}
+	},
+	"facility:crafting_bench_t1": {
+		"sound": "wood",
+		"textures": {
+			"north": "crafting_table_front",
+			"south": "crafting_table_front",
+			"east": "crafting_table_side",
+			"west": "crafting_table_side",
+			"down": "crafting_table_bottom",
+			"up": "facility_crafting_bench_t3"
+		}
+	},
 	"facility:forge_t1": {
 		"sound": "stone",
 		"textures": {
@@ -17,6 +39,28 @@
 			"south": "facility_foundry_t1_side1",
 			"east": "facility_foundry_t1_side2",
 			"west": "facility_foundry_t1_side2",
+			"down": "smithing_table_bottom",
+			"up": "smithing_table_top"
+		}
+	},
+	"facility:forge_t2": {
+		"sound": "stone",
+		"textures": {
+			"north": "facility_foundry_t2_side1",
+			"south": "facility_foundry_t2_side1",
+			"east": "facility_foundry_t2_side2",
+			"west": "facility_foundry_t2_side2",
+			"down": "smithing_table_bottom",
+			"up": "smithing_table_top"
+		}
+	},
+	"facility:forge_t3": {
+		"sound": "stone",
+		"textures": {
+			"north": "facility_foundry_t3_side1",
+			"south": "facility_foundry_t3_side1",
+			"east": "facility_foundry_t3_side2",
+			"west": "facility_foundry_t3_side2",
 			"down": "smithing_table_bottom",
 			"up": "smithing_table_top"
 		}
