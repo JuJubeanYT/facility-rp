@@ -37,6 +37,9 @@
 		},
 		"facility_mystifier_t3": {
 			"textures": "textures/blocks/benches/mystifier/t3"
+		},
+		"facility_mystifier_side": {
+			"textures": "textures/blocks/benches/mystifier/side"
 		}
 	}
 }

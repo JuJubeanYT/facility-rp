@@ -68,10 +68,10 @@
 	"facility:mystifier_t1": {
 		"sound": "chiseled_bookshelf",
 		"textures": {
-			"north": "chiseled_bookshelf_front",
-			"south": "chiseled_bookshelf_front",
-			"east": "chiseled_bookshelf_front",
-			"west": "chiseled_bookshelf_front",
+			"north": "facility_mystifier_side",
+			"south": "facility_mystifier_side",
+			"east": "facility_mystifier_side",
+			"west": "facility_mystifier_side",
 			"down": "chiseled_bookshelf_top",
 			"up": "facility_mystifier_t1"
 		}
@@ -79,10 +79,10 @@
 	"facility:mystifier_t2": {
 		"sound": "chiseled_bookshelf",
 		"textures": {
-			"north": "chiseled_bookshelf_front",
-			"south": "chiseled_bookshelf_front",
-			"east": "chiseled_bookshelf_front",
-			"west": "chiseled_bookshelf_front",
+			"north": "facility_mystifier_side",
+			"south": "facility_mystifier_side",
+			"east": "facility_mystifier_side",
+			"west": "facility_mystifier_side",
 			"down": "chiseled_bookshelf_top",
 			"up": "facility_mystifier_t2"
 		}
@@ -90,10 +90,10 @@
 	"facility:mystifier_t3": {
 		"sound": "chiseled_bookshelf",
 		"textures": {
-			"north": "chiseled_bookshelf_front",
-			"south": "chiseled_bookshelf_front",
-			"east": "chiseled_bookshelf_front",
-			"west": "chiseled_bookshelf_front",
+			"north": "facility_mystifier_side",
+			"south": "facility_mystifier_side",
+			"east": "facility_mystifier_side",
+			"west": "facility_mystifier_side",
 			"down": "chiseled_bookshelf_top",
 			"up": "facility_mystifier_t3"
 		}
