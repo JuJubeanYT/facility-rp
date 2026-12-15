@@ -64,5 +64,38 @@
 			"down": "smithing_table_bottom",
 			"up": "smithing_table_top"
 		}
+	},
+	"facility:mystifier_t1": {
+		"sound": "chiseled_bookshelf",
+		"textures": {
+			"north": "chiseled_bookshelf_front",
+			"south": "chiseled_bookshelf_front",
+			"east": "chiseled_bookshelf_front",
+			"west": "chiseled_bookshelf_front",
+			"down": "chiseled_bookshelf_top",
+			"up": "facility_mystifier_t1"
+		},
+		"facility:mystifier_t2": {
+			"sound": "chiseled_bookshelf",
+			"textures": {
+				"north": "chiseled_bookshelf_front",
+				"south": "chiseled_bookshelf_front",
+				"east": "chiseled_bookshelf_front",
+				"west": "chiseled_bookshelf_front",
+				"down": "chiseled_bookshelf_top",
+				"up": "facility_mystifier_t2"
+			}
+		},
+		"facility:mystifier_t3": {
+			"sound": "chiseled_bookshelf",
+			"textures": {
+				"north": "chiseled_bookshelf_front",
+				"south": "chiseled_bookshelf_front",
+				"east": "chiseled_bookshelf_front",
+				"west": "chiseled_bookshelf_front",
+				"down": "chiseled_bookshelf_top",
+				"up": "facility_mystifier_t3"
+			}
+		}
 	}
 }

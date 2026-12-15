@@ -28,6 +28,15 @@
 		},
 		"facility_foundry_t3_side2": {
 			"textures": "textures/blocks/benches/forge/t3_side2"
+		},
+		"facility_mystifier_t1": {
+			"textures": "textures/blocks/benches/mystifier/t1"
+		},
+		"facility_mystifier_t2": {
+			"textures": "textures/blocks/benches/mystifier/t2"
+		},
+		"facility_mystifier_t3": {
+			"textures": "textures/blocks/benches/mystifier/t3"
 		}
 	}
 }
